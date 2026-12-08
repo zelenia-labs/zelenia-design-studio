@@ -1,0 +1,16 @@
+{
+  "name": "zelenia-design-studio",
+  "displayName": "zelenia-design-studio",
+  "version": "1.0.0",
+  "description": "Brand discovery, Google Fonts (OFL) typography pairing, and isolated visual design critic workflows to eliminate AI slop across projects.",
+  "author": {
+    "name": "zelenia-labs",
+    "url": "https://github.com/zelenia-labs"
+  },
+  "repository": "https://github.com/zelenia-labs/zelenia-design-studio",
+  "suggestedPrompts": [
+    "Run brand discovery for this project using my references and generate DESIGN-SYSTEM.md",
+    "Redesign this project's visual identity and audit existing tokens for AI-slop discrepancies",
+    "Run the design critic loop on my latest UI changes against DESIGN-SYSTEM.md"
+  ]
+}
